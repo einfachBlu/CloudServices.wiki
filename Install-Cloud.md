@@ -1,5 +1,3 @@
-## Install Cloud
-
 ## Step 1 | Install the requierments
 [Click here](https://github.com/einfachBlu/CloudServices/wiki/Install-requirements)
 ***
