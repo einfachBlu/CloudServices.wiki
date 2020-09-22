@@ -12,11 +12,25 @@ sudo cp sigar-bin/lib/libsigar-`dpkg --print-architecture`-`uname -s | tr '[:upp
 ***
 ## Step 2 | Install Redis on one of your servers
 
+# Step 2.1 | Docker-Compose
+
+First the 'docker-compose.yml' must be downloaded. This is done as follows:
+```bash
+mkdir /opt/redis
+cd /opt/redis
+wget https://cdn.meidahosting.io/cloudservices/docker-compose.yml
+```
+then you must change the password in the `docker-compose.yml`file then you can **pull** and **start** die container with:
+```bash
+docker-compose pull
+docker-compose up -d
+```
+
+# Step 2.2 | Linux Repo
+
 ```bash
 sudo apt install redis-server
 ```
-## Step 2.1 | Redis create user for public access
-
 go to /etc/redis/redis.conf with nano, vi or sFTP and change the bind value
 
 ```bash
