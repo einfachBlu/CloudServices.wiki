@@ -1,0 +1,1 @@
+If there are errors in the manual, please report them on our discord. Thanks :)
