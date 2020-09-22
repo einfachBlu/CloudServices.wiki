@@ -12,7 +12,7 @@ sudo cp sigar-bin/lib/libsigar-`dpkg --print-architecture`-`uname -s | tr '[:upp
 ***
 ## Step 2 | Install Redis on one of your servers
 
-# Step 2.1 | Docker-Compose
+### Step 2.1 | Docker-Compose
 
 First the 'docker-compose.yml' must be downloaded. This is done as follows:
 ```bash
@@ -26,7 +26,7 @@ docker-compose pull
 docker-compose up -d
 ```
 
-# Step 2.2 | Linux Repo
+### Step 2.2 | Linux Repo
 
 ```bash
 sudo apt install redis-server
