@@ -1,5 +1,3 @@
-### Install requirements
-***
 ## Step 1 | Install Sigar on all linux servers using
 
 ```bash
