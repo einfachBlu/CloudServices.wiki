@@ -16,7 +16,7 @@ First the 'docker-compose.yml' must be downloaded. This is done as follows:
 ```bash
 mkdir /opt/redis
 cd /opt/redis
-wget https://cdn.meidahosting.io/cloudservices/docker-compose.yml
+wget https://cdn.mediahosting.io/cloudservices/docker-compose.yml
 ```
 then you must change the password in the `docker-compose.yml`file then you can **pull** and **start** die container with:
 ```bash
