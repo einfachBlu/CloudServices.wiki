@@ -69,7 +69,7 @@ to set the default version
 sudo update-alternatives --config java
 ```
 ***
-## Step 5| Install zip / unzip
+## Step 5| Install requiert utils
 ```bash
-sudo apt install zip unzip
+sudo apt install zip unzip screen
 ```
