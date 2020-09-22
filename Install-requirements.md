@@ -68,5 +68,8 @@ to set the default version
 ```bash
 sudo update-alternatives --config java
 ```
-
-
+***
+## Step 5| Install zip / unzip
+```bash
+sudo apt install zip unzip
+```
