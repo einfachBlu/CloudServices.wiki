@@ -37,7 +37,7 @@ After: bind 0.0.0.0
 ```
 and run `sudo service redis-server restart` to restart the redis-server.
 ***
-## Step 3 | Install Insync for TemplateSync
+## Step 3 | Install Insync for TemplateSync (Only needed for multi-root)
 [Insync](https://www.insynchq.com/)
 ***
 ## Step 4 | Install Java 8
